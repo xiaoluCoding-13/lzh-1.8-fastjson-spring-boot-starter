@@ -1,0 +1,5 @@
+com/lzh/fastjson/deserializer/FastjsonLocalTimeTwoDeserializer.class
+com/lzh/fastjson/deserializer/FastjsonYearMonthDeserializer.class
+com/lzh/fastjson/deserializer/FastjsonLocalTimeDeserializer.class
+com/lzh/fastjson/serializer/FastjsonYearMonthSerializer.class
+com/lzh/fastjson/serializer/FastjsonBigDecimalToStringSerializer.class
