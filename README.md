@@ -1,4 +1,4 @@
-# lzh-fastjson-spring-boot-starter
+# lzh-1.8-fastjson-spring-boot-starter
 
 该项目旨在为使用 FastJSON 的 Spring Boot 应用程序提供便捷的自动配置支持，特别针对一些特殊数据类型的序列化与反序列化进行了定制化处理。
 
@@ -36,4 +36,4 @@
 
 ---
 
-感谢您使用 `lzh-fastjson-spring-boot-starter`，希望它能为您的开发工作带来便利！
+感谢您使用 `lzh-1.8-fastjson-spring-boot-starter`，希望它能为您的开发工作带来便利！

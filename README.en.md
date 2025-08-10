@@ -1,4 +1,4 @@
-# lzh-fastjson-spring-boot-starter
+# lzh-1.8-fastjson-spring-boot-starter
 
 This project aims to provide convenient auto-configuration support for Spring Boot applications using FastJSON, with customized processing specially targeting the serialization and deserialization of certain data types.
 
@@ -36,4 +36,4 @@ For any questions or suggestions, please communicate via Gitee message or the pr
 
 ---
 
-Thank you for using `lzh-fastjson-spring-boot-starter`, and we hope it brings convenience to your development work!
+Thank you for using `lzh-1.8-fastjson-spring-boot-starter`, and we hope it brings convenience to your development work!

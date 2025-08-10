@@ -1,5 +1,5 @@
-/Users/jasonlu/Desktop/lzh/lzh-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/serializer/FastjsonYearMonthSerializer.java
-/Users/jasonlu/Desktop/lzh/lzh-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/deserializer/FastjsonLocalTimeDeserializer.java
-/Users/jasonlu/Desktop/lzh/lzh-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/serializer/FastjsonBigDecimalToStringSerializer.java
-/Users/jasonlu/Desktop/lzh/lzh-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/deserializer/FastjsonYearMonthDeserializer.java
-/Users/jasonlu/Desktop/lzh/lzh-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/deserializer/FastjsonLocalTimeTwoDeserializer.java
+/Users/jasonlu/Desktop/lzh/lzh-1.8-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/serializer/FastjsonYearMonthSerializer.java
+/Users/jasonlu/Desktop/lzh/lzh-1.8-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/deserializer/FastjsonLocalTimeDeserializer.java
+/Users/jasonlu/Desktop/lzh/lzh-1.8-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/serializer/FastjsonBigDecimalToStringSerializer.java
+/Users/jasonlu/Desktop/lzh/lzh-1.8-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/deserializer/FastjsonYearMonthDeserializer.java
+/Users/jasonlu/Desktop/lzh/lzh-1.8-fastjson-spring-boot-starter/src/main/java/com/lzh/fastjson/deserializer/FastjsonLocalTimeTwoDeserializer.java
